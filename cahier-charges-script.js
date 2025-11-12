@@ -5,21 +5,21 @@ const quizData = {
         {
             question: "Qu'est-ce qui caractérise principalement un cahier des charges ?",
             answers: [
-                "C'est un document facultatif pour guider le projet",
                 "C'est le document de référence contractuel du projet",
+                "C'est un document facultatif pour guider le projet",
                 "C'est uniquement un document technique"
             ],
-            correct: 1,
+            correct: 0,
             explanation: "Le cahier des charges est le document de référence contractuel du projet. Il doit être validé par le client avant le démarrage de la production et sert de base tout au long du projet et lors de la mise en ligne."
         },
         {
             question: "Quelle méthode permet de cadrer précisément un projet en répondant à des questions essentielles ?",
             answers: [
                 "La méthode SWOT",
-                "La méthode QQOQCP",
-                "La méthode SMART"
+                "La méthode SMART",
+                "La méthode QQOQCP"
             ],
-            correct: 1,
+            correct: 2,
             explanation: "La méthode QQOQCP (Qui, Quoi, Où, Quand, Comment, Pourquoi) permet de cadrer précisément votre projet en répondant à des questions essentielles sur tous les aspects du projet."
         },
         {
@@ -35,31 +35,31 @@ const quizData = {
         {
             question: "Quelles sont les trois caractéristiques d'un objectif SMART ?",
             answers: [
+                "Sécurisé, Méthodique, Agréable",
                 "Simple, Moderne, Accessible",
-                "Spécifique, Mesurable, Atteignable",
-                "Sécurisé, Méthodique, Agréable"
+                "Spécifique, Mesurable, Atteignable"
             ],
-            correct: 1,
+            correct: 2,
             explanation: "Un objectif SMART doit être Spécifique, Mesurable, Atteignable, Réaliste et Temporel. Cette méthode garantit que les objectifs sont bien définis, quantifiables et réalisables."
         },
         {
             question: "Pourquoi est-il important d'analyser l'existant si un site existe déjà ?",
             answers: [
-                "Pour critiquer l'ancien site",
                 "Pour identifier ce qui fonctionne et ce qui doit être amélioré",
+                "Pour critiquer l'ancien site",
                 "C'est une obligation légale"
             ],
-            correct: 1,
+            correct: 0,
             explanation: "L'analyse de l'existant permet d'identifier les forces et faiblesses du site actuel, d'analyser les performances qualitatives et quantitatives, et de déterminer ce qui doit être conservé ou amélioré."
         },
         {
             question: "Quelles sont les 6 phases principales d'un projet web ?",
             answers: [
                 "Design, Code, Test, Deploy, Monitor, Update",
-                "Panorama, Cadrage, Conception, Production, Mise en ligne, Vie du projet",
-                "Planification, Exécution, Contrôle, Clôture, Suivi, Maintenance"
+                "Planification, Exécution, Contrôle, Clôture, Suivi, Maintenance",
+                "Panorama, Cadrage, Conception, Production, Mise en ligne, Vie du projet"
             ],
-            correct: 1,
+            correct: 2,
             explanation: "Les 6 phases d'un projet web sont : Panorama (analyse), Cadrage (orientations), Conception (CDC), Production (développement), Mise en ligne (déploiement), et Vie du projet (maintenance)."
         }
     ],
@@ -68,61 +68,61 @@ const quizData = {
         {
             question: "Qu'est-ce qu'un wireframe (masque fonctionnel) ?",
             answers: [
+                "Un prototype fonctionnel codé",
                 "Une maquette graphique finale avec les couleurs",
-                "Un schéma montrant la position des éléments et la hiérarchie visuelle",
-                "Un prototype fonctionnel codé"
+                "Un schéma montrant la position des éléments et la hiérarchie visuelle"
             ],
-            correct: 1,
+            correct: 2,
             explanation: "Un wireframe est un masque fonctionnel qui montre les zones de navigation, la position des éléments, les liens et interactions, et la hiérarchie visuelle, sans les aspects graphiques finaux."
         },
         {
             question: "Pourquoi créer des personas pour un projet web ?",
             answers: [
-                "Pour remplir le cahier des charges",
                 "Pour mieux comprendre les cibles et adapter le site à leurs besoins",
+                "Pour remplir le cahier des charges",
                 "C'est une mode passagère"
             ],
-            correct: 1,
+            correct: 0,
             explanation: "Les personas permettent de définir des niveaux de lecture adaptés, de définir les parcours utilisateurs, de déterminer le périmètre fonctionnel, d'adapter le champ sémantique et d'orienter les choix de design."
         },
         {
             question: "Dans la partie technique du CDC, que doit-on spécifier concernant l'hébergement ?",
             answers: [
                 "Uniquement le nom du prestataire",
-                "Le type de serveur, la configuration requise, les accès et les modalités de livraison",
-                "Rien, c'est au client de décider"
+                "Rien, c'est au client de décider",
+                "Le type de serveur, la configuration requise, les accès et les modalités de livraison"
             ],
-            correct: 1,
+            correct: 2,
             explanation: "La partie technique doit spécifier le type de serveur (mutualisé, VPS, dédié, cloud), la configuration requise, les accès FTP/SSH, et les modalités de livraison."
         },
         {
             question: "Quelle est l'importance de la Definition of Done dans un projet ?",
             answers: [
-                "Elle définit quand une fonctionnalité est terminée et prête",
                 "Elle marque la fin du projet",
+                "Elle définit quand une fonctionnalité est terminée et prête",
                 "Elle n'est pas importante"
             ],
-            correct: 0,
+            correct: 1,
             explanation: "La Definition of Done établit les critères clairs pour qu'un élément soit considéré comme terminé : code testé, documenté, intégré, validé. Elle assure la qualité de l'incrément."
         },
         {
             question: "Pourquoi est-il important de définir une direction artistique claire ?",
             answers: [
+                "Ce n'est pas important",
                 "Pour impressionner le client",
-                "Pour donner une vision claire au graphiste concernant l'ambiance et l'identité visuelle",
-                "Ce n'est pas important"
+                "Pour donner une vision claire au graphiste concernant l'ambiance et l'identité visuelle"
             ],
-            correct: 1,
+            correct: 2,
             explanation: "La direction artistique apporte une vision claire au graphiste concernant le ton créatif, l'identité visuelle, l'impression voulue et les références inspirantes pour le projet."
         },
         {
             question: "Que doit inclure la partie éditoriale du CDC ?",
             answers: [
-                "Uniquement le texte du site",
                 "Le nom de domaine, la localisation, la ligne éditoriale et les types de contenus",
+                "Uniquement le texte du site",
                 "Seulement le nom de domaine"
             ],
-            correct: 1,
+            correct: 0,
             explanation: "La partie éditoriale doit couvrir le choix du nom de domaine, les versions linguistiques, la ligne éditoriale (ton, sémantique) et tous les types de contenus (vidéos, images, textes, etc.)."
         }
     ],
@@ -131,61 +131,61 @@ const quizData = {
         {
             question: "Qu'est-ce que le recettage dans un projet web ?",
             answers: [
-                "La phase de conception graphique",
                 "La validation de l'ensemble des fonctionnalités du cahier des charges par des tests",
+                "La phase de conception graphique",
                 "La mise en production du site"
             ],
-            correct: 1,
+            correct: 0,
             explanation: "Le recettage est une méthode de validation par checklist qui reprend l'ensemble des fonctionnalités du cahier des charges à tester avant la mise en production."
         },
         {
             question: "Quelles sont les mentions légales obligatoires sur un site web selon la LCEN ?",
             answers: [
+                "Seulement l'adresse email",
                 "Uniquement le nom de l'entreprise",
-                "Dénomination, siège social, téléphone, structure juridique, responsables et hébergeur",
-                "Seulement l'adresse email"
+                "Dénomination, siège social, téléphone, structure juridique, responsables et hébergeur"
             ],
-            correct: 1,
+            correct: 2,
             explanation: "La LCEN du 21 juin 2004 impose des mentions légales incluant : dénomination, siège social, téléphone, structure juridique, capital social, numéros SIREN/TVA/APE, responsables de publication et informations sur l'hébergeur."
         },
         {
             question: "Que signifie RGPD et depuis quand est-il applicable ?",
             answers: [
-                "Règlement Général sur la Protection des Données, applicable depuis mai 2018",
                 "Règles Générales pour la Publicité en ligne, applicable depuis 2020",
+                "Règlement Général sur la Protection des Données, applicable depuis mai 2018",
                 "Réseau Général de Protection Digitale, applicable depuis 2015"
             ],
-            correct: 0,
+            correct: 1,
             explanation: "Le RGPD (Règlement Général sur la Protection des Données) est applicable depuis mai 2018. Il régit la collecte, le traitement et la protection des données personnelles."
         },
         {
             question: "Quelle est la différence entre maintenance corrective et maintenance évolutive ?",
             answers: [
+                "C'est la même chose avec des noms différents",
                 "Aucune différence",
-                "Corrective = correction de bugs, Évolutive = nouvelles fonctionnalités",
-                "C'est la même chose avec des noms différents"
+                "Corrective = correction de bugs, Évolutive = nouvelles fonctionnalités"
             ],
-            correct: 1,
+            correct: 2,
             explanation: "La maintenance corrective intervient lors d'une défaillance pour corriger le problème. La maintenance évolutive fait évoluer le site suite à des retours d'expérience ou de nouveaux besoins fonctionnels."
         },
         {
             question: "Pourquoi utiliser des outils de tracking comme Google Analytics ?",
             answers: [
-                "Pour espionner les utilisateurs",
                 "Pour connaître les visiteurs, mesurer la performance et optimiser le site",
+                "Pour espionner les utilisateurs",
                 "C'est obligatoire"
             ],
-            correct: 1,
+            correct: 0,
             explanation: "Le tracking permet de connaître les comportements des visiteurs, la zone d'influence, les contenus pertinents, et la notoriété du site pour mieux l'optimiser."
         },
         {
             question: "Qu'est-ce qu'un scénario de test dans la phase de recettage ?",
             answers: [
+                "Une liste de bugs",
                 "Un script de film",
-                "Un parcours utilisateur détaillé avec des étapes précises à vérifier",
-                "Une liste de bugs"
+                "Un parcours utilisateur détaillé avec des étapes précises à vérifier"
             ],
-            correct: 1,
+            correct: 2,
             explanation: "Un scénario de test définit la page de départ, les points primordiaux à tester, les conditions de test, les comportements anormaux à vérifier, avec des étapes précises à suivre."
         }
     ]
