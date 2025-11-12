@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide Interactif - Cahier des Charges</title>
+    <link rel="stylesheet" href="cahier-charges-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-title">📋 Cahier des Charges</div>
+            <ul class="nav-links">
+                <li><a href="#introduction" class="nav-link active">Introduction</a></li>
+                <li><a href="#contexte" class="nav-link">Contexte</a></li>
+                <li><a href="#cibles" class="nav-link">Cibles</a></li>
+                <li><a href="#fonctionnel" class="nav-link">Fonctionnel</a></li>
+                <li><a href="#methodologie" class="nav-link">Méthodologie</a></li>
+                <li><a href="#qualite" class="nav-link">Qualité</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contenu Principal -->
+    <div class="main-content">
+        
+        <!-- SECTION 1: INTRODUCTION -->
+        <section id="introduction" class="section">
+            <h2 class="section-title">📋 Introduction au Cahier des Charges</h2>
+            
+            <div class="dropdown active">
+                <div class="dropdown-title">Qu'est-ce qu'un cahier des charges ?</div>
+                <div class="dropdown-content">
+                    <p>Le cahier des charges constitue <strong>le document de référence du projet</strong>. C'est un peu le livret de famille auquel on pourra faire référence tout au long de la production et lors de la mise en ligne.</p>
+                    
+                    <div class="alert alert-info">
+                        <strong>💡 Point clé :</strong>
+                        C'est un document contractuel qui doit donc être validé par le client avant le démarrage de la production.
+                    </div>
+                    
+                    <p>Pour assurer un suivi optimum, il est essentiel de :</p>
+                    <ul>
+                        <li>Mettre en place un <strong>versioning</strong> rigoureux</li>
+                        <li>Assurer la <strong>traçabilité</strong> des demandes d'évolution et de modification</li>
+                        <li>Conserver <strong>toutes les versions</strong> du document</li>
+                        <li>Documenter les modifications en page de garde</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Typologies de projets web</div>
+                <div class="dropdown-content">
+                    <div class="cards-grid">
+                        <div class="card card-primary">
+                            <h4>🛒 Sites Internet</h4>
+                            <ul>
+                                <li>E-commerce</li>
+                                <li>Blog</li>
+                                <li>Institutionnel</li>
+                                <li>Communautaire</li>
+                                <li>Intranet/Extranet</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-secondary">
+                            <h4>💼 Applications BtoB</h4>
+                            <ul>
+                                <li>Publishing</li>
+                                <li>Newsletter</li>
+                                <li>CRM (gestion clients)</li>
+                                <li>Outils métier</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>📱 Autres formats</h4>
+                            <ul>
+                                <li>Applications mobiles</li>
+                                <li>Applications tablettes</li>
+                                <li>Démonstrations interactives</li>
+                                <li>Webzine & webdoc</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Les phases d'un projet web</div>
+                <div class="dropdown-content">
+                    <div class="alert alert-warning">
+                        <strong>⚠️ Important :</strong>
+                        Chaque phase doit être validée avant de passer à la suivante pour garantir la réussite du projet.
+                    </div>
+                    
+                    <div class="cards-grid">
+                        <div class="card">
+                            <h4>1️⃣ Panorama</h4>
+                            <p>Analyse préalable du contexte, des cibles, des ressources et de l'environnement concurrentiel.</p>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>2️⃣ Cadrage</h4>
+                            <p>Formalisation des grandes orientations via la lettre/note de cadrage. Premier jalon du projet.</p>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>3️⃣ Conception</h4>
+                            <p>Élaboration du cahier des charges détaillé : fonctionnel, graphique, technique, budget et planning.</p>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>4️⃣ Production</h4>
+                            <p>Développement, intégration des contenus, tests et recettage du projet.</p>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>5️⃣ Mise en ligne</h4>
+                            <p>Validation finale, déploiement en production et mise en ligne du projet.</p>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>6️⃣ Vie du projet</h4>
+                            <p>Maintenance, suivi, évolutions et optimisations continues du projet.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: CONTEXTE & OBJECTIFS -->
+        <section id="contexte" class="section">
+            <h2 class="section-title">🎯 Contexte & Objectifs du Projet</h2>
+            
+            <div class="dropdown">
+                <div class="dropdown-title">Définition du besoin</div>
+                <div class="dropdown-content">
+                    <h3>Types d'objectifs</h3>
+                    <div class="cards-grid">
+                        <div class="card card-primary">
+                            <h4>💰 Commerciaux</h4>
+                            <ul>
+                                <li>Vendre en ligne</li>
+                                <li>Prospecter</li>
+                                <li>Recruter des contacts</li>
+                                <li>Générer des leads</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-secondary">
+                            <h4>📚 Informer - Éduquer</h4>
+                            <ul>
+                                <li>Communiquer sur l'entreprise</li>
+                                <li>Présenter produits/services</li>
+                                <li>Partager expertise</li>
+                                <li>Former les utilisateurs</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>🤝 Échanger - Partager</h4>
+                            <ul>
+                                <li>Sites communautaires</li>
+                                <li>Réseaux sociaux internes</li>
+                                <li>Forums et discussions</li>
+                                <li>Collaboration</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>🎉 Événementiel</h4>
+                            <ul>
+                                <li>Lancement produit</li>
+                                <li>Lancement film/livre</li>
+                                <li>Retransmission en direct</li>
+                                <li>Campagnes temporaires</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="alert alert-success">
+                        <strong>✅ Critères essentiels :</strong>
+                        Les objectifs doivent être <strong>mesurables, quantifiables et réalistes</strong>.
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">📝 Méthode QQOQCP - Checklist Interactive</div>
+                <div class="dropdown-content">
+                    <p>La méthode QQOQCP permet de cadrer précisément votre projet en répondant à des questions essentielles.</p>
+                    
+                    <div class="checklist-container">
+                        <h3>Checklist de Cadrage</h3>
+                        
+                        <div class="checklist-section">
+                            <h4>❓ QUOI - Le Projet</h4>
+                            <div class="checklist-items">
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Problématique identifiée et formulée clairement</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Périmètre du projet défini</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Points hors périmètre identifiés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Impacts du projet évalués</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Résultats attendus définis</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Liste des livrables établie</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Priorités définies</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Prérequis identifiés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Risques identifiés et évalués</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>KPI (indicateurs clés) définis</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="checklist-section">
+                            <h4>👥 QUI - Les Acteurs</h4>
+                            <div class="checklist-items">
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Chef de projet identifié</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Équipe projet constituée</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Disponibilité des ressources vérifiée</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Besoins en recrutement évalués</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Prestataires/partenaires identifiés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Interlocuteurs client définis</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Parties prenantes externes listées</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Annuaire projet créé</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Utilisateurs clés identifiés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Responsables validation définis</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="checklist-section">
+                            <h4>📍 OÙ - Les Lieux</h4>
+                            <div class="checklist-items">
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Locaux/sites concernés identifiés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Déplacements planifiés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Salle de réunion réservée</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Télétravail envisagé ou non</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="checklist-section">
+                            <h4>⏰ QUAND - Le Planning</h4>
+                            <div class="checklist-items">
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Date de démarrage fixée</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Date de livraison définie</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Jalons principaux identifiés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Dates clés établies</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Fréquence comités projet définie</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Fréquence comités pilotage définie</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Charge de travail estimée</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Plan de charge établi</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="checklist-section">
+                            <h4>🛠️ COMMENT - Les Moyens</h4>
+                            <div class="checklist-items">
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Budget alloué défini</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Taille d'équipe validée</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Matériels nécessaires listés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Logiciels requis identifiés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Formations équipe prévues</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Formations utilisateurs prévues</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Contraintes métier identifiées</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Méthodologie définie</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Outils de gestion choisis</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Plan de communication établi</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="checklist-section">
+                            <h4>❓ POURQUOI - Les Enjeux</h4>
+                            <div class="checklist-items">
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Contexte du projet documenté</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Enjeux identifiés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Objectifs clairement définis</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Objectif prioritaire identifié</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Justification du projet établie</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Points à améliorer listés</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Changement espéré défini</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Impacts échec évalués</span>
+                                </label>
+                                <label class="checklist-item">
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                    <span>Impacts succès évalués</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Analyse de l'existant</div>
+                <div class="dropdown-content">
+                    <h3>Si un site existe déjà</h3>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <h4>🎨 Le Site</h4>
+                            <ul>
+                                <li>Ergonomie actuelle</li>
+                                <li>Graphisme et identité</li>
+                                <li>Contenu éditorial</li>
+                                <li>Référencement</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>📊 Performance Qualitative</h4>
+                            <ul>
+                                <li>Présence réseaux sociaux</li>
+                                <li>E-réputation (positif/négatif/neutre)</li>
+                                <li>Positionnement SEO</li>
+                                <li>Obsolescence technique</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>📈 Performance Quantitative</h4>
+                            <ul>
+                                <li>Volume de trafic</li>
+                                <li>Taux de conversion</li>
+                                <li>Fidélisation visiteurs</li>
+                                <li>Backlinks</li>
+                                <li>Chiffre d'affaires</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Benchmark de l'environnement</div>
+                <div class="dropdown-content">
+                    <h3>Analyse concurrentielle</h3>
+                    <p><strong>Pourquoi faire un benchmark ?</strong></p>
+                    <ul>
+                        <li>Comprendre le secteur et vous distinguer</li>
+                        <li>Vous inspirer sans copier</li>
+                        <li>Ne pas reproduire les erreurs</li>
+                        <li>Définir votre stratégie de positionnement</li>
+                    </ul>
+
+                    <h3>Comment procéder ?</h3>
+                    <div class="cards-grid">
+                        <div class="card card-primary">
+                            <h4>1. Recherche</h4>
+                            <ul>
+                                <li>Nom entreprise concurrente</li>
+                                <li>Mots-clés sectoriels</li>
+                                <li>Mots-clés produits/services</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-secondary">
+                            <h4>2. Analyse site</h4>
+                            <ul>
+                                <li>Hiérarchisation</li>
+                                <li>Structure et ergonomie</li>
+                                <li>Graphisme</li>
+                                <li>Services proposés</li>
+                                <li>Discours et ton</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>3. Analyse SEO</h4>
+                            <ul>
+                                <li>Mots-clés utilisés</li>
+                                <li>Balises META</li>
+                                <li>Contenu optimisé</li>
+                                <li>Backlinks</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="alert alert-info">
+                        <strong>💡 Astuce :</strong>
+                        Synthétisez vos analyses dans une matrice SWOT (Forces, Faiblesses, Opportunités, Menaces) avant de rédiger votre brief.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ 1 -->
+        <section id="quiz1" class="section">
+            <h2 class="section-title">🎯 Quiz 1 - Contexte & Objectifs</h2>
+            <div class="quiz-container">
+                <div id="quiz1-content">
+                    <!-- Questions générées par JS -->
+                </div>
+                <div class="quiz-progress">
+                    <span>Question <span id="quiz1-current">1</span> sur 6</span>
+                    <span class="quiz-score">Score: <span id="quiz1-score">0</span>/6</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: CIBLES & RESSOURCES -->
+        <section id="cibles" class="section">
+            <h2 class="section-title">👥 Cibles & Ressources</h2>
+            
+            <div class="dropdown">
+                <div class="dropdown-title">Analyse des cibles</div>
+                <div class="dropdown-content">
+                    <div class="alert alert-warning">
+                        <strong>⚠️ Principe fondamental :</strong>
+                        Vous ne produisez pas un site pour vous-même ni pour l'entreprise, mais <strong>pour des cibles précises</strong>.
+                    </div>
+
+                    <h3>Questions essentielles sur vos cibles</h3>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <h4>🎯 Type de cibles</h4>
+                            <ul>
+                                <li>Professionnels (BtoB) ?</li>
+                                <li>Particuliers (BtoC) ?</li>
+                                <li>Quel secteur d'activité ?</li>
+                                <li>Taille entreprises (PME/Grands comptes) ?</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>👤 Profil démographique</h4>
+                            <ul>
+                                <li>Tranche d'âge</li>
+                                <li>Catégorie socioprofessionnelle</li>
+                                <li>Situation familiale</li>
+                                <li>Mode de vie</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>🌍 Localisation</h4>
+                            <ul>
+                                <li>Locale / Régionale</li>
+                                <li>Nationale</li>
+                                <li>Internationale</li>
+                                <li>Langue(s) utilisée(s)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>💭 Comportement</h4>
+                            <ul>
+                                <li>Pourquoi viennent-elles ?</li>
+                                <li>Quelles sont leurs attentes ?</li>
+                                <li>Leurs motivations ?</li>
+                                <li>Vos points forts pour elles ?</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Méthode des Personas</div>
+                <div class="dropdown-content">
+                    <p>Créer des <strong>personas</strong> permet de mieux comprendre vos cibles et d'adapter votre site à leurs besoins.</p>
+
+                    <h3>🎭 Création d'une fiche Persona</h3>
+                    
+                    <div class="cards-grid">
+                        <div class="card card-gradient">
+                            <h4>Profil Personnel</h4>
+                            <ul>
+                                <li>Nom et photo</li>
+                                <li>Âge, sexe, situation</li>
+                                <li>Métier, CSP</li>
+                                <li>Centres d'intérêt</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-gradient">
+                            <h4>Profil Technologique</h4>
+                            <ul>
+                                <li>Niveau d'aisance digital</li>
+                                <li>Usages web/mobile</li>
+                                <li>Équipement possédé</li>
+                                <li>Applications utilisées</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-gradient">
+                            <h4>Par rapport au site</h4>
+                            <ul>
+                                <li>Besoins et attentes</li>
+                                <li>Objectifs de visite</li>
+                                <li>Freins et frustrations</li>
+                                <li>Motivations</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-gradient">
+                            <h4>Scénario d'usage</h4>
+                            <ul>
+                                <li>Ce qu'il va faire</li>
+                                <li>Comment il va le faire</li>
+                                <li>Parcours type</li>
+                                <li>Points de friction</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>🎯 Objectifs de la méthode Personas</h3>
+                    <ul>
+                        <li>Définir des <strong>niveaux de lecture adaptés</strong> à chaque cible</li>
+                        <li>Définir les <strong>parcours utilisateurs</strong></li>
+                        <li>Déterminer le <strong>périmètre fonctionnel</strong></li>
+                        <li>Adapter le <strong>champ sémantique</strong></li>
+                        <li>Orienter les choix de <strong>design</strong></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Analyse des ressources</div>
+                <div class="dropdown-content">
+                    <div class="cards-grid">
+                        <div class="card card-primary">
+                            <h4>💰 Ressources Budgétaires</h4>
+                            <ul>
+                                <li>Budget disponible ?</li>
+                                <li>Suffisant pour les objectifs ?</li>
+                                <li>Solutions alternatives ?</li>
+                                <li>Répartition par poste</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-secondary">
+                            <h4>👥 Ressources Humaines</h4>
+                            <ul>
+                                <li>Qui peut intervenir en interne ?</li>
+                                <li>Compétences métier disponibles ?</li>
+                                <li>Prestataires nécessaires ?</li>
+                                <li>Disponibilité des équipes ?</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>🖥️ Ressources Matérielles</h4>
+                            <ul>
+                                <li>Espaces de travail</li>
+                                <li>Logiciels requis</li>
+                                <li>Matériel informatique</li>
+                                <li>Outils collaboratifs</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="alert alert-info">
+                        <strong>💡 Conseil :</strong>
+                        Évaluez vos ressources dès le départ pour éviter les blocages en cours de projet.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: FONCTIONNEL & TECHNIQUE -->
+        <section id="fonctionnel" class="section">
+            <h2 class="section-title">⚙️ Fonctionnel & Technique</h2>
+            
+            <div class="dropdown">
+                <div class="dropdown-title">Partie éditoriale</div>
+                <div class="dropdown-content">
+                    <div class="cards-grid">
+                        <div class="card">
+                            <h4>🌐 Nom de domaine</h4>
+                            <ul>
+                                <li>Choix du nom</li>
+                                <li>Extension (.fr, .com, etc.)</li>
+                                <li>Disponibilité</li>
+                                <li>Argumentation du choix</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>🌍 Localisation</h4>
+                            <ul>
+                                <li>Versions linguistiques</li>
+                                <li>Gestion multilingue</li>
+                                <li>Adaptations culturelles</li>
+                                <li>Traductions professionnelles</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>✍️ Ligne éditoriale</h4>
+                            <ul>
+                                <li>Ton utilisé</li>
+                                <li>Inspirations</li>
+                                <li>Champ sémantique</li>
+                                <li>Mots-clés SEO</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>📝 Types de contenus</h3>
+                    <p>Énoncez les différents types de contenus et leur gestion :</p>
+                    <ul>
+                        <li><strong>Vidéos :</strong> formats, compression, hébergement (YouTube, Vimeo, auto-hébergé)</li>
+                        <li><strong>Images :</strong> formats (JPG, PNG, WebP), dimensions, optimisation</li>
+                        <li><strong>Textes :</strong> longueur, structure, SEO</li>
+                        <li><strong>Podcasts :</strong> format audio, hébergement</li>
+                        <li><strong>Documents :</strong> PDF, Word - poids max, modalités d'accès</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Partie fonctionnelle</div>
+                <div class="dropdown-content">
+                    <h3>🗂️ Architecture de l'information</h3>
+                    <p>Cette partie décrit la hiérarchisation et l'organisation du contenu.</p>
+
+                    <div class="alert alert-info">
+                        <strong>💡 Méthodes :</strong>
+                        Utilisez le <strong>tri de cartes</strong> pour valider l'organisation avec les utilisateurs.
+                    </div>
+
+                    <h3>🖼️ Masques fonctionnels (Wireframes)</h3>
+                    <p>Créez un masque fonctionnel par typologie de page pour montrer :</p>
+                    <ul>
+                        <li>Les zones de navigation</li>
+                        <li>La position des éléments</li>
+                        <li>Les liens et interactions</li>
+                        <li>La hiérarchie visuelle</li>
+                    </ul>
+
+                    <h3>⚙️ Fonctionnalités à définir</h3>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <h4>🔍 Recherche</h4>
+                            <ul>
+                                <li>Moteur de recherche interne</li>
+                                <li>Filtres avancés</li>
+                                <li>Auto-complétion</li>
+                                <li>Recherche facettes</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>👤 Espace utilisateur</h4>
+                            <ul>
+                                <li>Inscription/Connexion</li>
+                                <li>Profil utilisateur</li>
+                                <li>Gestion compte</li>
+                                <li>Mot de passe oublié</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>🛒 E-commerce</h4>
+                            <ul>
+                                <li>Panier</li>
+                                <li>Paiement sécurisé</li>
+                                <li>Gestion commandes</li>
+                                <li>Suivi livraison</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>📧 Communication</h4>
+                            <ul>
+                                <li>Formulaires de contact</li>
+                                <li>Newsletter</li>
+                                <li>Chat en direct</li>
+                                <li>Notifications</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Partie graphique</div>
+                <div class="dropdown-content">
+                    <h3>🎨 Direction artistique</h3>
+                    <p>Apportez une vision claire au graphiste concernant :</p>
+
+                    <div class="cards-grid">
+                        <div class="card card-primary">
+                            <h4>Ton créatif</h4>
+                            <ul>
+                                <li>Partis-pris graphiques</li>
+                                <li>Ambiance souhaitée</li>
+                                <li>Références inspirantes</li>
+                                <li>Mood board</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-secondary">
+                            <h4>Identité visuelle</h4>
+                            <ul>
+                                <li>Charte graphique existante</li>
+                                <li>Logo et déclinaisons</li>
+                                <li>Palette de couleurs</li>
+                                <li>Typographies</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>Impression voulue</h4>
+                            <ul>
+                                <li>Émotions : sécurité, joie, curiosité</li>
+                                <li>Atmosphère : élégance, modernité, dynamisme</li>
+                                <li>Codes sectoriels</li>
+                                <li>Codes des cibles</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>🖼️ Maquettes graphiques</h3>
+                    <p>Les maquettes doivent correspondre aux gabarits fonctionnels et inclure :</p>
+                    <ul>
+                        <li>Tous les états (normal, survol, actif)</li>
+                        <li>Les interactions et animations</li>
+                        <li>Les déclinaisons responsive (desktop, tablette, mobile)</li>
+                        <li>Les pictogrammes et icônes</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Partie technique</div>
+                <div class="dropdown-content">
+                    <h3>🔧 Technologies à utiliser</h3>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <h4>Front-end</h4>
+                            <ul>
+                                <li>HTML5, CSS3, JavaScript</li>
+                                <li>Framework (React, Vue, Angular)</li>
+                                <li>Bibliothèques UI</li>
+                                <li>Accessibilité (RGAA, WCAG)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>Back-end</h4>
+                            <ul>
+                                <li>Langage (PHP, Node.js, Python)</li>
+                                <li>Framework (Laravel, Symfony, Express)</li>
+                                <li>CMS (WordPress, Drupal, Strapi)</li>
+                                <li>Base de données (MySQL, PostgreSQL, MongoDB)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>Hébergement</h4>
+                            <ul>
+                                <li>Type serveur (mutualisé, VPS, dédié, cloud)</li>
+                                <li>Configuration requise</li>
+                                <li>Accès FTP/SSH</li>
+                                <li>Modalités de livraison</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>Sécurité</h4>
+                            <ul>
+                                <li>Certificat SSL</li>
+                                <li>Protection RGPD</li>
+                                <li>Sauvegardes automatiques</li>
+                                <li>Pare-feu et anti-virus</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>⚙️ Configuration Back-office</h3>
+                    <p>Définissez les besoins de gestion du contenu :</p>
+                    <ul>
+                        <li>Rôles et permissions utilisateurs</li>
+                        <li>Workflow de validation</li>
+                        <li>Gestion multilingue</li>
+                        <li>Interface d'administration intuitive</li>
+                    </ul>
+
+                    <div class="alert alert-warning">
+                        <strong>⚠️ Important :</strong>
+                        Cette partie doit être élaborée conjointement avec le directeur technique et les développeurs.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ 2 -->
+        <section id="quiz2" class="section">
+            <h2 class="section-title">⚙️ Quiz 2 - Fonctionnel & Technique</h2>
+            <div class="quiz-container">
+                <div id="quiz2-content">
+                    <!-- Questions générées par JS -->
+                </div>
+                <div class="quiz-progress">
+                    <span>Question <span id="quiz2-current">1</span> sur 6</span>
+                    <span class="quiz-score">Score: <span id="quiz2-score">0</span>/6</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: MÉTHODOLOGIE & PLANNING -->
+        <section id="methodologie" class="section">
+            <h2 class="section-title">📅 Méthodologie & Planning</h2>
+            
+            <div class="dropdown">
+                <div class="dropdown-title">Méthodologies de gestion de projet</div>
+                <div class="dropdown-content">
+                    <div class="cards-grid">
+                        <div class="card card-primary">
+                            <h4>📊 Méthodologie Linéaire (Gantt)</h4>
+                            <p><strong>Découpage chronologique des phases</strong></p>
+                            <ul>
+                                <li>Déterminer toutes les tâches et sous-tâches</li>
+                                <li>Affecter les ressources à chaque tâche</li>
+                                <li>Déterminer la durée de chaque tâche</li>
+                                <li>Identifier les dépendances</li>
+                                <li>Positionner dans le temps (planning ou rétro-planning)</li>
+                            </ul>
+                            <div class="alert alert-info">
+                                <strong>✅ Adapté pour :</strong> Projets avec périmètre stable et bien défini
+                            </div>
+                        </div>
+                        
+                        <div class="card card-secondary">
+                            <h4>🔄 Méthodologie Agile (Scrum)</h4>
+                            <p><strong>Approche itérative et amélioration continue</strong></p>
+                            <ul>
+                                <li>Cycles de développement courts (sprints)</li>
+                                <li>Implication forte du client</li>
+                                <li>Plus de souplesse et réactivité</li>
+                                <li>Retours réguliers pour affinement</li>
+                            </ul>
+                            <div class="alert alert-success">
+                                <strong>✅ Adapté pour :</strong> Projets évolutifs nécessitant de la flexibilité
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>🔄 Détail de la méthode Agile</h3>
+                    <ol>
+                        <li><strong>Définition du cadre fonctionnel</strong> et ordonnancement de la production</li>
+                        <li><strong>Découpage en phases</strong> (Road map) d'une durée déterminée</li>
+                        <li><strong>Structuration en sprints</strong> (cycles/incréments)</li>
+                        <li><strong>Chaque sprint comprend :</strong>
+                            <ul>
+                                <li>Point de cadrage initial</li>
+                                <li>Réunions flash quotidiennes (daily stand-up)</li>
+                                <li>Point final de présentation</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Planning et coordination</div>
+                <div class="dropdown-content">
+                    <h3>📋 Outils de planification</h3>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <h4>Logiciels recommandés</h4>
+                            <ul>
+                                <li>Microsoft Project</li>
+                                <li>Planisware</li>
+                                <li>PlanningForce</li>
+                                <li>Open Workbench (gratuit)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>Fonctionnalités essentielles</h4>
+                            <ul>
+                                <li>Timeline visuelle</li>
+                                <li>Liaison des tâches</li>
+                                <li>Hiérarchisation tâches/sous-tâches</li>
+                                <li>Gestion des chevauchements</li>
+                                <li>Affectation des ressources</li>
+                                <li>Suivi de l'avancement</li>
+                                <li>Détection des dépassements</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>👥 Coordination des intervenants</h3>
+                    <p>L'équipe projet peut comprendre :</p>
+                    <div class="cards-grid">
+                        <div class="card card-accent">
+                            <h4>Direction</h4>
+                            <ul>
+                                <li>Chef de projet</li>
+                                <li>Directeur technique</li>
+                                <li>Directeur artistique</li>
+                                <li>Directeur de création</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>Création</h4>
+                            <ul>
+                                <li>Webdesigner / Graphiste</li>
+                                <li>UX Designer</li>
+                                <li>Rédacteur web</li>
+                                <li>Photographe / Vidéaste</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>Technique</h4>
+                            <ul>
+                                <li>Développeur Front-end</li>
+                                <li>Développeur Back-end</li>
+                                <li>Intégrateur</li>
+                                <li>Administrateur système</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Étapes de production et livrables</div>
+                <div class="dropdown-content">
+                    <h3>📦 Livrables par phase</h3>
+                    
+                    <div class="cards-grid">
+                        <div class="card">
+                            <h4>1️⃣ Phase Cadrage</h4>
+                            <ul>
+                                <li>Note de cadrage validée</li>
+                                <li>Brief client</li>
+                                <li>Benchmark concurrentiel</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>2️⃣ Phase Conception</h4>
+                            <ul>
+                                <li>Cahier des charges complet</li>
+                                <li>Personas</li>
+                                <li>Wireframes</li>
+                                <li>Arborescence</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>3️⃣ Phase Graphique</h4>
+                            <ul>
+                                <li>Maquettes desktop</li>
+                                <li>Maquettes responsive</li>
+                                <li>Charte graphique web</li>
+                                <li>Bibliothèque d'icônes</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>4️⃣ Phase Développement</h4>
+                            <ul>
+                                <li>Site en pré-production</li>
+                                <li>Documentation technique</li>
+                                <li>Guide d'administration</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>5️⃣ Phase Test</h4>
+                            <ul>
+                                <li>Plan de test</li>
+                                <li>Rapport de recettage</li>
+                                <li>Corrections effectuées</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>6️⃣ Phase Livraison</h4>
+                            <ul>
+                                <li>Site en production</li>
+                                <li>Formation utilisateurs</li>
+                                <li>Documentation finale</li>
+                                <li>PV de recette signé</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="alert alert-warning">
+                        <strong>⚠️ Attention :</strong>
+                        Chaque livrable doit être validé par le client avant de passer à l'étape suivante.
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Budget du projet</div>
+                <div class="dropdown-content">
+                    <h3>💰 Calcul en jours-homme</h3>
+                    <p>Le budget se calcule en <strong>jours-homme</strong>. Chaque poste correspond à une étape de production et à un intervenant.</p>
+
+                    <div class="cards-grid">
+                        <div class="card card-primary">
+                            <h4>Cadrage</h4>
+                            <ul>
+                                <li>Directeur de clientèle</li>
+                                <li>Directeur technique</li>
+                                <li>Chef de projet</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-secondary">
+                            <h4>Direction artistique</h4>
+                            <ul>
+                                <li>Directeur artistique</li>
+                                <li>Webdesigner</li>
+                                <li>Graphiste</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>Technique</h4>
+                            <ul>
+                                <li>Intégrateur</li>
+                                <li>Développeur(s)</li>
+                                <li>Testeur / QA</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>Contenu & Suivi</h4>
+                            <ul>
+                                <li>Rédacteur web</li>
+                                <li>Chef de projet (suivi)</li>
+                                <li>Formation utilisateurs</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>📊 Exemple de décomposition budgétaire</h3>
+                    <p><strong>Exemple simplifié :</strong></p>
+                    <ul>
+                        <li><strong>Cadrage :</strong> 2 jours × 700€ = 1 400€</li>
+                        <li><strong>Direction artistique :</strong> 2 jours × 700€ = 1 400€</li>
+                        <li><strong>Webdesign :</strong> 3 jours × 500€ = 1 500€</li>
+                        <li><strong>Intégration :</strong> 3 jours × 600€ = 1 800€</li>
+                        <li><strong>Développement :</strong> Variable selon fonctionnalités</li>
+                    </ul>
+
+                    <div class="alert alert-info">
+                        <strong>💡 Conseil :</strong>
+                        Détaillez chaque fonctionnalité paramétrée/développée avec le temps d'intervention du développeur.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: QUALITÉ & SUIVI -->
+        <section id="qualite" class="section">
+            <h2 class="section-title">🔍 Qualité & Suivi du Projet</h2>
+            
+            <div class="dropdown">
+                <div class="dropdown-title">Recettage et tests</div>
+                <div class="dropdown-content">
+                    <h3>✅ Méthode de recettage par checklist</h3>
+                    <p>Document reprenant l'ensemble des fonctionnalités du cahier des charges à tester.</p>
+
+                    <div class="cards-grid">
+                        <div class="card">
+                            <h4>Tests à effectuer</h4>
+                            <ul>
+                                <li>Référencement (balises, sitemap, robots.txt)</li>
+                                <li>Conformité aux maquettes</li>
+                                <li>Navigation et ergonomie</li>
+                                <li>Compatibilité navigateurs</li>
+                                <li>Responsive (mobile, tablette)</li>
+                                <li>Formulaires</li>
+                                <li>Liens et redirections</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>Navigateurs à tester</h4>
+                            <ul>
+                                <li>Firefox (dernière version)</li>
+                                <li>Chrome (dernière version)</li>
+                                <li>Safari (Mac/iOS)</li>
+                                <li>Edge (Windows)</li>
+                                <li>Versions mobiles</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>🎯 Scénarios de test</h3>
+                    <p>Pour les sites e-commerce et applications fonctionnelles :</p>
+                    <ol>
+                        <li><strong>Identifier la page de départ</strong> (landing page selon campagnes)</li>
+                        <li><strong>Définir les points primordiaux</strong> à tester (tunnel de conversion, impression générale)</li>
+                        <li><strong>Identifier les conditions</strong> de test</li>
+                        <li><strong>Vérifier les comportements anormaux</strong> (erreurs, messages d'alerte)</li>
+                        <li><strong>Rédiger précisément les étapes</strong> du jeu de test</li>
+                    </ol>
+
+                    <div class="alert alert-success">
+                        <strong>✅ Validation :</strong>
+                        Le document de recettage doit être signé par toutes les parties et vaut pour "Bon pour mise en production".
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Démarche qualité</div>
+                <div class="dropdown-content">
+                    <h3>🎯 À la conception</h3>
+                    <ul>
+                        <li>Étude approfondie du contexte, cibles, objectifs</li>
+                        <li>Prise de partis-pris et définition de la problématique</li>
+                        <li>Cohérence des solutions avec les besoins</li>
+                        <li>Bonne compréhension client des enjeux</li>
+                        <li>Validation de toutes les étapes</li>
+                    </ul>
+
+                    <h3>⚙️ Durant la production</h3>
+                    <ul>
+                        <li>Respect de la méthodologie définie</li>
+                        <li>Respect des plannings</li>
+                        <li>Transmission des livrables dans les délais</li>
+                        <li>Satisfaction client</li>
+                        <li>Satisfaction des équipes</li>
+                    </ul>
+
+                    <h3>🧪 Phase de test</h3>
+                    <ul>
+                        <li>Vérification scrupuleuse de l'ensemble des fonctionnalités</li>
+                        <li>Tests sur tous les navigateurs et supports</li>
+                        <li>Scénarios de test cohérents</li>
+                        <li>Adéquation avec le cahier des charges</li>
+                    </ul>
+
+                    <h3>🚀 Mise en production</h3>
+                    <ul>
+                        <li>Pas de bugs lors de la bascule</li>
+                        <li>Bonne anticipation des problèmes potentiels</li>
+                        <li>Documentation de déploiement</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Aspects juridiques</div>
+                <div class="dropdown-content">
+                    <h3>⚖️ Mentions légales obligatoires</h3>
+                    <div class="alert alert-warning">
+                        <strong>⚠️ Légal :</strong>
+                        Loi pour la Confiance dans l'Économie Numérique (LCEN) du 21 juin 2004. Amende de 750€ en cas d'absence.
+                    </div>
+
+                    <div class="cards-grid">
+                        <div class="card card-primary">
+                            <h4>Informations entreprise</h4>
+                            <ul>
+                                <li>Dénomination ou raison sociale</li>
+                                <li>Siège social</li>
+                                <li>Numéro de téléphone</li>
+                                <li>Structure juridique</li>
+                                <li>Capital social (si société)</li>
+                                <li>N° SIREN, TVA et APE</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-secondary">
+                            <h4>Responsables</h4>
+                            <ul>
+                                <li>Responsable de la publication</li>
+                                <li>Directeur de publication</li>
+                                <li>Responsable rédactionnel</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>Hébergement</h4>
+                            <ul>
+                                <li>Nom de l'hébergeur</li>
+                                <li>Raison sociale</li>
+                                <li>Adresse</li>
+                                <li>Numéro de téléphone</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>🔒 RGPD - Protection des données</h3>
+                    <p><strong>Règlement Général sur la Protection des Données</strong> - applicable depuis mai 2018</p>
+
+                    <h4>6 actions essentielles :</h4>
+                    <ol>
+                        <li><strong>Préparer l'organisation :</strong> Sensibiliser les équipes, nommer un DPD si nécessaire (+250 employés)</li>
+                        <li><strong>Contrôler les données :</strong> Cartographier où sont les données, qui y accède, documenter les traitements</li>
+                        <li><strong>Contrôler les prestataires :</strong> Vérifier leur conformité RGPD</li>
+                        <li><strong>Obtenir les consentements :</strong> Mettre en place des méthodes pour solliciter et archiver les consentements</li>
+                        <li><strong>Garantir les droits :</strong> Procédures pour accès, rectification, suppression des données</li>
+                        <li><strong>Prévoir les incidents :</strong> Détection et rapport sous 72h en cas de violation</li>
+                    </ol>
+
+                    <div class="alert alert-info">
+                        <strong>💡 En pratique :</strong>
+                        <ul>
+                            <li>Bannière cookies conforme</li>
+                            <li>Politique de confidentialité claire</li>
+                            <li>Formulaires avec consentement explicite</li>
+                            <li>Droit à l'oubli implémenté</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <div class="dropdown-title">Maintenance et suivi</div>
+                <div class="dropdown-content">
+                    <h3>🔧 Types de maintenance</h3>
+                    <div class="cards-grid">
+                        <div class="card card-primary">
+                            <h4>Maintenance Corrective</h4>
+                            <p>Intervention lors d'une défaillance pour dépanner puis corriger le problème.</p>
+                            <ul>
+                                <li><strong>Palliative :</strong> Dépannage temporaire</li>
+                                <li><strong>Curative :</strong> Correction définitive</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-secondary">
+                            <h4>Maintenance Évolutive</h4>
+                            <p>Faire évoluer le site suite à des retours d'expérience ou de nouveaux besoins fonctionnels.</p>
+                            <ul>
+                                <li>Nouvelles fonctionnalités</li>
+                                <li>Améliorations UX</li>
+                                <li>Optimisations</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="card card-accent">
+                            <h4>Maintenance Adaptative</h4>
+                            <p>Mettre à niveau pour maintenir la compatibilité avec les nouvelles versions.</p>
+                            <ul>
+                                <li>Mise à jour navigateurs</li>
+                                <li>Nouvelles normes web</li>
+                                <li>Évolutions technologiques</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>📊 Veille et suivi du trafic</h3>
+                    <h4>🔍 Tracking (Google Analytics, Matomo)</h4>
+                    <ul>
+                        <li><strong>Connaître les visiteurs :</strong> comportements, équipements, préférences</li>
+                        <li><strong>Zone d'influence :</strong> couverture géographique</li>
+                        <li><strong>Contenus pertinents :</strong> pages les plus consultées</li>
+                        <li><strong>Notoriété :</strong> recherches directes, réseaux sociaux, backlinks</li>
+                    </ul>
+
+                    <h4>🔎 Référencement</h4>
+                    <ul>
+                        <li><strong>Durant la production :</strong> Optimisation on-page, mots-clés</li>
+                        <li><strong>Après mise en ligne :</strong> Suivi positionnement, ajustements SEO</li>
+                        <li><strong>Animation :</strong> Contenus réguliers, actualités</li>
+                        <li><strong>Backlinking :</strong> Stratégie de liens entrants</li>
+                    </ul>
+
+                    <h4>📈 Évolution du site</h4>
+                    <ul>
+                        <li>Être force de proposition : conseils et recommandations</li>
+                        <li>Auditer régulièrement : visites, site, contenus, SEO, réseaux sociaux</li>
+                        <li>Démarche proactive : propositions d'évolution</li>
+                        <li>Alertes : anticiper les problèmes</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUIZ 3 -->
+        <section id="quiz3" class="section">
+            <h2 class="section-title">🔍 Quiz 3 - Qualité & Suivi</h2>
+            <div class="quiz-container">
+                <div id="quiz3-content">
+                    <!-- Questions générées par JS -->
+                </div>
+                <div class="quiz-progress">
+                    <span>Question <span id="quiz3-current">1</span> sur 6</span>
+                    <span class="quiz-score">Score: <span id="quiz3-score">0</span>/6</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SYNTHÈSE FINALE -->
+        <section id="synthese" class="section">
+            <h2 class="section-title">✨ Synthèse - Checklist Cahier des Charges</h2>
+            
+            <div class="checklist-container">
+                <h3>Checklist complète pour réussir votre cahier des charges</h3>
+                
+                <div class="checklist-section">
+                    <h4>📋 Documents de cadrage</h4>
+                    <div class="checklist-items">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Lettre/Note de cadrage rédigée et validée</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Méthode QQOQCP complétée</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Cahier des charges détaillé rédigé</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Versioning et traçabilité mis en place</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checklist-section">
+                    <h4>🎯 Analyse et définition</h4>
+                    <div class="checklist-items">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Objectifs SMART définis</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Cibles analysées et personas créés</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Benchmark concurrentiel réalisé</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Analyse de l'existant effectuée (si applicable)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checklist-section">
+                    <h4>⚙️ Spécifications fonctionnelles</h4>
+                    <div class="checklist-items">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Arborescence du site définie</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Wireframes créés pour chaque template</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Fonctionnalités détaillées et priorisées</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Parcours utilisateurs définis</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checklist-section">
+                    <h4>🎨 Spécifications graphiques</h4>
+                    <div class="checklist-items">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Direction artistique validée</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Charte graphique web créée</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Maquettes desktop validées</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Maquettes responsive validées</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checklist-section">
+                    <h4>🔧 Spécifications techniques</h4>
+                    <div class="checklist-items">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Technologies choisies et documentées</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Hébergement défini et configuré</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Back-office spécifié</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Sécurité et RGPD pris en compte</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checklist-section">
+                    <h4>📅 Planning et budget</h4>
+                    <div class="checklist-items">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Planning détaillé avec jalons</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Budget détaillé en jours-homme</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Équipe projet constituée</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Méthodologie de travail définie</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checklist-section">
+                    <h4>✅ Qualité et juridique</h4>
+                    <div class="checklist-items">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Plan de tests et recette défini</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Mentions légales rédigées</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Politique RGPD implémentée</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span>Plan de maintenance défini</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="alert alert-success" style="margin-top: 2rem;">
+                <strong>🎉 Félicitations !</strong>
+                <p>Vous disposez maintenant de toutes les clés pour rédiger un cahier des charges complet et professionnel. N'oubliez pas que c'est un document vivant qui peut évoluer, mais chaque modification doit être validée et tracée.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>📋 Guide Interactif - Cahier des Charges Web | © 2024</p>
+        <p>Basé sur le cours de Gabirault St-Amand</p>
+    </footer>
+
+    <script src="cahier-charges-script.js"></script>
+</body>
+</html>
